@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:53:45Z",
+  "generated_at": "2026-12-16T12:53:37Z",
   "forecast_requests": 55,
   "forecasts_saved": 0,
   "empty_or_unsupported": 0,
@@ -393,17 +393,17 @@
   ],
   "injury_days": [
     {
-      "date": "2026-12-14",
-      "http_status": "200",
-      "status": "provider_error"
-    },
-    {
       "date": "2026-12-15",
       "http_status": "200",
       "status": "provider_error"
     },
     {
       "date": "2026-12-16",
+      "http_status": "200",
+      "status": "provider_error"
+    },
+    {
+      "date": "2026-12-17",
       "http_status": "200",
       "status": "provider_error"
     }
